@@ -1,0 +1,6 @@
+{
+  "name": "AK Consultancy and Documentation",
+  "description": "Property deeds, GHMC & Cantonment permissions, GST and business licences, and government certificates in Tar Bund, Hyderabad & Secunderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
