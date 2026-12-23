@@ -40,11 +40,7 @@ export function TopBarAndHeader() {
             href="#top"
             className="flex items-center gap-4 min-w-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-[4px]"
           >
-            <div className="w-10 h-10 bg-light-primary text-light-on-primary rounded-[4px] flex items-center justify-center shrink-0">
-              <span className="font-headline text-[18px] leading-[24px] font-semibold tracking-tight">
-                AK
-              </span>
-            </div>
+            <img src="/logo.png" alt="" className="h-14 w-auto shrink-0" />
             <div className="flex flex-col min-w-0">
               <span className="font-headline text-[18px] leading-[24px] font-semibold text-light-on-surface truncate">
                 {OFFICE_INFO.name}

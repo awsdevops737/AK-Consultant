@@ -80,6 +80,7 @@ export const SERVICE_OPTIONS: ServiceOption[] = [
     value: 'Documentation Advisory & Loan Support',
     label: 'Advisory & Loans: Mortgage / Loan Paperwork',
   },
+  { value: 'Other Service', label: 'Other service (named in your note)' },
 ];
 
 export const FOLLOW_UP_OPTIONS: string[] = [

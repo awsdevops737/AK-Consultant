@@ -2,15 +2,14 @@ import { useRef, useState } from 'react';
 import { Carousel } from './components/Carousel';
 import { FloatingButtons, OwnerProfile, StepsAndFaq } from './components/Extras';
 import { HeroEnquirySection } from './components/HeroEnquirySection';
+import { AllServices } from './components/AllServices';
 import { OfficeDetailsAndFooter } from './components/OfficeDetailsAndFooter';
 import { ServicesChecklistSection } from './components/ServicesChecklistSection';
 import { TopBarAndHeader } from './components/TopBarAndHeader';
 import { SERVICE_OPTIONS } from './data/consultancyData';
 
 export default function App() {
-  const [selectedService, setSelectedService] = useState(
-    SERVICE_OPTIONS[0].value
-  );
+  const [selectedService, setSelectedService] = useState(SERVICE_OPTIONS[0].value);
   const [notes, setNotes] = useState('');
   const [formFocusTrigger, setFormFocusTrigger] = useState(0);
   const nameInputRef = useRef<HTMLInputElement | null>(null);
@@ -21,10 +20,7 @@ export default function App() {
       setNotes(prefillNote);
     }
     setFormFocusTrigger((prev) => prev + 1);
-    const enquirySection = document.getElementById('enquiry-form');
-    if (enquirySection) {
-      enquirySection.scrollIntoView({ behavior: 'smooth' });
-    }
+    document.getElementById('enquiry-form')?.scrollIntoView({ behavior: 'smooth' });
   };
 
   return (
@@ -41,11 +37,11 @@ export default function App() {
           nameInputRef={nameInputRef}
           formFocusTrigger={formFocusTrigger}
         />
-
         <ServicesChecklistSection onEnquireService={handleEnquireService} />
-
+        <AllServices onEnquire={handleEnquireService} />
         <StepsAndFaq />
         <OwnerProfile />
+        <img src="/logo-full.png" alt="AK Consultancy and Documentation, 9010742685" className="mx-auto my-8 w-full max-w-sm px-6" />
         <OfficeDetailsAndFooter />
         <FloatingButtons />
       </main>
